@@ -1,19 +1,19 @@
 class Taskfleet < Formula
   desc "Taskfleet CLI for orchestrating AI-agent workflows on a developer's machine."
-  homepage "https://github.com/jarimustonen/taskfleet"
-  version "0.20.0"
+  homepage "https://github.com/Open-Habitat/taskfleet"
+  version "0.21.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/jarimustonen/taskfleet/releases/download/v0.20.0/taskfleet-aarch64-apple-darwin.tar.xz"
-    sha256 "ddd5c8072a4b5d321ff062a4e7bf493def460bb8cf63aed3ade1cffd1c669fdf"
+    url "https://github.com/Open-Habitat/taskfleet/releases/download/v0.21.0/taskfleet-aarch64-apple-darwin.tar.xz"
+    sha256 "7f21d6a5207503c2c516727e6321e3e14f4c36029da35b39db4e6bb2141b1f9e"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jarimustonen/taskfleet/releases/download/v0.20.0/taskfleet-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "804fc81a48ed52829f4e11896e402a684a7824f01925f83391464a7d7d1c900e"
+      url "https://github.com/Open-Habitat/taskfleet/releases/download/v0.21.0/taskfleet-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "12acdaa0416d40b84dc667eff5b62f217f0535d7656ca6dbe92bab9dedac956c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jarimustonen/taskfleet/releases/download/v0.20.0/taskfleet-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "52303a3d4b7e71364340264db003b2340de8ce8aaae4f032dd9aabd8c5180e56"
+      url "https://github.com/Open-Habitat/taskfleet/releases/download/v0.21.0/taskfleet-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a8262afe1abc35bb541fc5ca1226f04195bef9cbc9e58f256144bce3beb4d949"
     end
   end
   license "MIT"
