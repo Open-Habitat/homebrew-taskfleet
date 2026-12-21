@@ -1,19 +1,19 @@
 class Taskfleet < Formula
   desc "Taskfleet CLI for orchestrating AI-agent workflows on a developer's machine."
   homepage "https://github.com/Open-Habitat/taskfleet"
-  version "0.32.0"
+  version "0.33.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/Open-Habitat/taskfleet/releases/download/v0.32.0/taskfleet-aarch64-apple-darwin.tar.xz"
-    sha256 "47309748174f0244314336018a76261fc819eadacebb4e6f9b65703a4ea6b953"
+    url "https://github.com/Open-Habitat/taskfleet/releases/download/v0.33.0/taskfleet-aarch64-apple-darwin.tar.xz"
+    sha256 "05a6b5b79bad17bf17045c436146df3438a0e21a5fbeafadcbe862694a69bdc2"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Open-Habitat/taskfleet/releases/download/v0.32.0/taskfleet-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "cd7caf0ec10affd4187b877e50ede6d95659cd99dfe8296432b77e3c4b19e86c"
+      url "https://github.com/Open-Habitat/taskfleet/releases/download/v0.33.0/taskfleet-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "359d5953cb184a6fbcb67fb7c61f1e557742511b768aff6665250887e729123b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Open-Habitat/taskfleet/releases/download/v0.32.0/taskfleet-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "61981421fc3cd96db6e48409b783bc82ca1b56526952b7d918c4f573d3508454"
+      url "https://github.com/Open-Habitat/taskfleet/releases/download/v0.33.0/taskfleet-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5b2307022710eb4e9eed55a2a3490b38fe337267a3388957145d72e40a30e6c0"
     end
   end
   license "MIT"
